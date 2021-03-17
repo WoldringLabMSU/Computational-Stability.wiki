@@ -10,22 +10,27 @@ import seaborn as sb
 import matplotlib.pyplot as plt
 import pandas as pd
 
+# Create a dataframe that reads the excel file containing my data and remove the 1st row (WT to WT ddG which should be 0)
 df = pd.read_excel('1H0T_PS_output.xlsx', 'Sheet1')
 df.head(-1)
 
+# Call for a 11x9 plot, indicate a seaborn heatmap for access to specific plot design settings
 fig, ax = plt.subplots(figsize=(11, 9))
 sb.heatmap(df, cmap="bwr_r", vmin= -5, vmax= 5, center= 0, square= True)
 
+# organization and addition of proper axis labels and positioning
 ax.xaxis.tick_top()
 xticks_labels = ['Q9', 'Q10', 'N11', 'F13', 'Y14', 'L17', 'H18', 'E24', 'E25', 'R27', 'N28', 'Q32', 'K35']
 plt.xticks(np.arange(13) + .5, labels=xticks_labels)
 yticks_labels = ['G', 'A', 'L', 'V', 'I', 'P', 'R', 'T', 'S', 'C', 'M', 'K', 'E', 'Q', 'D', 'N', 'W', 'Y', 'F', 'H']
 plt.yticks(np.arange(20) + .5, labels=yticks_labels, rotation=0)
 
+# This only shows me the image in Jupiter Notebook, but I just took a screenshot on my mac
 plt.show()
 #+END_EXAMPLE
 
 Which looks like this:
 
+[[https://github.com/WoldringLabMSU/Computational-Stability/blob/65a6c0c8a65a32a0fd0479003e70b172d248830e/Heatmap_Example.png]]
 
 
