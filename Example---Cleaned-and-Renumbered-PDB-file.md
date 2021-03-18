@@ -2,7 +2,7 @@ The initial file preparation for ddg_monomer requires "cleaning" and "renumberin
 
 https://github.com/WoldringLabMSU/Computational-Stability/blob/65a6c0c8a65a32a0fd0479003e70b172d248830e/1H0T_WT_A.pdb
 
-Following cleaning, the user must renumber the PDB in the case that positions do not begin with 1 (6th column). It is evident whether this is the case or not when seeing the cleaned file, but we ran the command anyways to show the process:
+Following cleaning, the user must renumber the PDB in the case that positions do not begin with 1 (6th column). It is evident whether this is the case or not when seeing the cleaned file, but some other useful information is retained (12th column) after running the python renumber script and corresponding command provided:
 
 https://github.com/WoldringLabMSU/Computational-Stability/blob/65a6c0c8a65a32a0fd0479003e70b172d248830e/1H0T_WT_Renum.pdb
 
