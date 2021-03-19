@@ -6,7 +6,7 @@ Rosetta executables for performing commands can differ depending on the above sp
 
 In the Rosetta directory there are 4 other directories: demos, documentation, main, and tools
 
-From here the user can follow the PATH into the directory containing all of the executables, as they would when running commands to perform Rosetta executables:
+From here the user can follow the PATH into the directory containing all of the executables, as they would when running commands to perform Rosetta executables (except this PATH will begin from the directory containing the input files):
 
 #+BEGIN_EXAMPLE
 cd /main/source/bin/
