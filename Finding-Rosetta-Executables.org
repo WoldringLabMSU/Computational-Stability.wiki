@@ -1,0 +1,15 @@
+A common difference between users' version of Rosetta depends on how the user builds Rosetta, whether that entails multithreading support and under what OS. More information on Rosetta build documentation can be found here:
+
+https://new.rosettacommons.org/docs/latest/build_documentation/Build-Documentation
+
+Rosetta executables for performing commands can differ depending on the above specifications. While ddg_monomer.linuxgccrelease is how certain executables are named, for some users the available executables may be ddg_monomer.static.linuxgccrelease or ddg_monomer.cxx11threadmpiserialization.linuxgccrelease. Most importantly, locating Rosetta executables will confirm which versions are available to the user.
+
+In the Rosetta directory there are 4 other directories: demos, documentation, main, and tools
+
+From here the user can follow the PATH into the directory containing all of the executables, as they would when running commands to perform Rosetta executables:
+
+#+BEGIN_EXAMPLE
+cd /main/source/bin/
+#+END_EXAMPLE
+
+In here you will notice all of the executables available in your Rosetta version, and the proper naming to call when typing out the command. 
