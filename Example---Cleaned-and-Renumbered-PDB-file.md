@@ -6,5 +6,5 @@ Following cleaning, the user must renumber the PDB in the case that positions do
 
 https://github.com/WoldringLabMSU/Computational-Stability/blob/65a6c0c8a65a32a0fd0479003e70b172d248830e/1H0T_WT_Renum.pdb
 
-Once the output file from renumbering is created, and you have recorded the changes to position numbering, you are ready to begin the steps for high or low resolution ddg_monomer.
+Once the output file from renumbering is created, and you have recorded the changes to position numbering, you are ready to optimize your resfile/mutfile and begin the steps for high or low resolution ddg_monomer.
 
