@@ -12,4 +12,4 @@ From here the user can follow the PATH into the directory containing all of the 
 cd /main/source/bin/
 #+END_EXAMPLE
 
-In here you will notice all of the executables available in your Rosetta version, and the proper naming to call when typing out the command. 
+In here you will notice all of the executables available in your Rosetta version, and the proper naming to call when typing out the command. It is important to note that even though ddg_monomer.linuxgccrelease exists in the /bin directory, it is usually not the proper executable to use when running your command. 
